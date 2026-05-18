@@ -1,0 +1,19 @@
+name: Workflow Suggestion
+description: Suggest a workflow or process improvement
+title: "[Workflow] "
+body:
+  - type: textarea
+    id: pain
+    attributes:
+      label: Current Pain
+      description: What step feels awkward or too heavy?
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: Proposed Improvement
+      description: What change would make it better?
+    validations:
+      required: true
+

@@ -1,0 +1,17 @@
+name: Privacy Concern
+description: Report a privacy or safety issue in the template
+title: "[Privacy] "
+body:
+  - type: textarea
+    id: issue
+    attributes:
+      label: Concern
+      description: What content or behavior looks unsafe?
+    validations:
+      required: true
+  - type: textarea
+    id: mitigation
+    attributes:
+      label: Suggested Fix
+      description: How should it be mitigated?
+

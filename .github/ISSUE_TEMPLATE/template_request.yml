@@ -1,0 +1,17 @@
+name: Template Request
+description: Request a new template or note pattern
+title: "[Template] "
+body:
+  - type: input
+    id: object
+    attributes:
+      label: Object Type
+      description: What kind of note or artifact do you want a template for?
+    validations:
+      required: true
+  - type: textarea
+    id: fields
+    attributes:
+      label: Required Fields
+      description: What information should the template capture?
+

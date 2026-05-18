@@ -1,0 +1,46 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Obsidian local state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# Secrets and local files
+.env
+.private/
+local/
+secrets/
+*.key
+*.pem
+*.token
+
+# Large or sensitive files
+*.pdf
+*.sqlite
+*.sqlite-journal
+*.sqlite.bak
+
+# Logs and build outputs
+*.log
+*.tmp
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Experiment outputs
+raw_results/
+large_results/
+datasets/
+checkpoints/
+profiles/
+

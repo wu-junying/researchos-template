@@ -1,0 +1,19 @@
+name: Design Feedback
+description: Suggest a design improvement for ResearchOS
+title: "[Design] "
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What design decision are you reacting to?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggestion
+      description: What would you change and why?
+    validations:
+      required: true
+
